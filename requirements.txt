@@ -1,0 +1,13 @@
+# Core analysis
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+
+# Database access (SQL Server pipeline in src/ and the notebook)
+sqlalchemy
+pyodbc
+
+# Notebook
+jupyter

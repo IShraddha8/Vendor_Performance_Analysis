@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Logs & local databases
+logs/
+*.log
+*.db
+*.sqlite
+
+# Large raw datasets (download from the link in data/data.txt)
+data/*.csv
+data/raw/
+*.bak
+*.mdf
+*.ldf
+
+# Generated demo outputs
+demo_synthetic/charts/
+demo_synthetic/inventory.db
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

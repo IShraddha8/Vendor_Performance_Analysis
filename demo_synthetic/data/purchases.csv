@@ -1,0 +1,301 @@
+VendorNumber,VendorName,Brand,Description,PurchasePrice,Quantity,Dollars
+7,E & J Gallo Winery,101,Brand_1,38.2,245,9359.0
+7,E & J Gallo Winery,101,Brand_1,38.2,56,2139.2
+7,E & J Gallo Winery,101,Brand_1,38.2,100,3820.0
+7,E & J Gallo Winery,101,Brand_1,38.2,392,14974.4
+7,E & J Gallo Winery,101,Brand_1,38.2,226,8633.2
+7,E & J Gallo Winery,101,Brand_1,38.2,489,18679.8
+7,E & J Gallo Winery,101,Brand_1,38.2,411,15700.2
+7,E & J Gallo Winery,101,Brand_1,38.2,235,8977.0
+7,E & J Gallo Winery,101,Brand_1,38.2,241,9206.2
+7,E & J Gallo Winery,101,Brand_1,38.2,147,5615.4
+7,E & J Gallo Winery,101,Brand_1,38.2,175,6685.0
+4,Constellation Brands,102,Brand_2,37.86,17,643.62
+4,Constellation Brands,102,Brand_2,37.86,164,6209.04
+4,Constellation Brands,102,Brand_2,37.86,331,12531.66
+4,Constellation Brands,102,Brand_2,37.86,191,7231.26
+4,Constellation Brands,102,Brand_2,37.86,247,9351.42
+4,Constellation Brands,102,Brand_2,37.86,90,3407.4
+4,Constellation Brands,102,Brand_2,37.86,288,10903.68
+4,Constellation Brands,102,Brand_2,37.86,70,2650.2
+13,Vineyard Brands,103,Brand_3,3.4,49,166.6
+13,Vineyard Brands,103,Brand_3,3.4,66,224.4
+13,Vineyard Brands,103,Brand_3,3.4,445,1513.0
+13,Vineyard Brands,103,Brand_3,3.4,138,469.2
+13,Vineyard Brands,103,Brand_3,3.4,288,979.2
+13,Vineyard Brands,103,Brand_3,3.4,32,108.8
+13,Vineyard Brands,103,Brand_3,3.4,112,380.8
+13,Vineyard Brands,103,Brand_3,3.4,48,163.2
+13,Vineyard Brands,103,Brand_3,3.4,344,1169.6
+13,Vineyard Brands,103,Brand_3,3.4,290,986.0
+13,Vineyard Brands,103,Brand_3,3.4,450,1530.0
+13,Vineyard Brands,103,Brand_3,3.4,335,1139.0
+13,Vineyard Brands,103,Brand_3,3.4,132,448.8
+13,Vineyard Brands,103,Brand_3,3.4,352,1196.8
+15,Uncorked,104,Brand_4,4.31,235,1012.85
+15,Uncorked,104,Brand_4,4.31,194,836.14
+15,Uncorked,104,Brand_4,4.31,229,986.99
+15,Uncorked,104,Brand_4,4.31,389,1676.59
+15,Uncorked,104,Brand_4,4.31,381,1642.11
+15,Uncorked,104,Brand_4,4.31,287,1236.97
+15,Uncorked,104,Brand_4,4.31,450,1939.5
+15,Uncorked,104,Brand_4,4.31,125,538.75
+15,Uncorked,104,Brand_4,4.31,120,517.2
+15,Uncorked,104,Brand_4,4.31,465,2004.15
+15,Uncorked,104,Brand_4,4.31,237,1021.47
+15,Uncorked,104,Brand_4,4.31,263,1133.53
+15,Uncorked,104,Brand_4,4.31,363,1564.53
+11,Truett Hurst,105,Brand_5,32.91,460,15138.6
+11,Truett Hurst,105,Brand_5,32.91,415,13657.65
+11,Truett Hurst,105,Brand_5,32.91,141,4640.31
+11,Truett Hurst,105,Brand_5,32.91,322,10597.02
+11,Truett Hurst,105,Brand_5,32.91,169,5561.79
+11,Truett Hurst,105,Brand_5,32.91,229,7536.39
+11,Truett Hurst,105,Brand_5,32.91,311,10235.01
+11,Truett Hurst,105,Brand_5,32.91,238,7832.58
+11,Truett Hurst,105,Brand_5,32.91,176,5792.16
+11,Truett Hurst,105,Brand_5,32.91,156,5133.96
+8,Martignetti Companies,106,Brand_6,25.79,164,4229.56
+8,Martignetti Companies,106,Brand_6,25.79,100,2579.0
+8,Martignetti Companies,106,Brand_6,25.79,476,12276.04
+8,Martignetti Companies,106,Brand_6,25.79,237,6112.23
+8,Martignetti Companies,106,Brand_6,25.79,184,4745.36
+8,Martignetti Companies,106,Brand_6,25.79,117,3017.43
+8,Martignetti Companies,106,Brand_6,25.79,322,8304.38
+8,Martignetti Companies,106,Brand_6,25.79,446,11502.34
+8,Martignetti Companies,106,Brand_6,25.79,56,1444.24
+8,Martignetti Companies,106,Brand_6,25.79,272,7014.88
+13,Vineyard Brands,107,Brand_7,5.66,390,2207.4
+13,Vineyard Brands,107,Brand_7,5.66,391,2213.06
+13,Vineyard Brands,107,Brand_7,5.66,117,662.22
+13,Vineyard Brands,107,Brand_7,5.66,105,594.3
+13,Vineyard Brands,107,Brand_7,5.66,117,662.22
+13,Vineyard Brands,107,Brand_7,5.66,444,2513.04
+13,Vineyard Brands,107,Brand_7,5.66,85,481.1
+13,Vineyard Brands,107,Brand_7,5.66,191,1081.06
+13,Vineyard Brands,107,Brand_7,5.66,117,662.22
+13,Vineyard Brands,107,Brand_7,5.66,6,33.96
+13,Vineyard Brands,107,Brand_7,5.66,134,758.44
+5,Brown-Forman,108,Brand_8,58.5,347,20299.5
+5,Brown-Forman,108,Brand_8,58.5,489,28606.5
+5,Brown-Forman,108,Brand_8,58.5,228,13338.0
+5,Brown-Forman,108,Brand_8,58.5,229,13396.5
+5,Brown-Forman,108,Brand_8,58.5,389,22756.5
+5,Brown-Forman,108,Brand_8,58.5,407,23809.5
+5,Brown-Forman,108,Brand_8,58.5,130,7605.0
+5,Brown-Forman,108,Brand_8,58.5,134,7839.0
+5,Brown-Forman,108,Brand_8,58.5,57,3334.5
+5,Brown-Forman,108,Brand_8,58.5,176,10296.0
+7,E & J Gallo Winery,109,Brand_9,16.27,164,2668.28
+7,E & J Gallo Winery,109,Brand_9,16.27,202,3286.54
+7,E & J Gallo Winery,109,Brand_9,16.27,420,6833.4
+7,E & J Gallo Winery,109,Brand_9,16.27,251,4083.77
+7,E & J Gallo Winery,109,Brand_9,16.27,328,5336.56
+7,E & J Gallo Winery,109,Brand_9,16.27,443,7207.61
+7,E & J Gallo Winery,109,Brand_9,16.27,207,3367.89
+7,E & J Gallo Winery,109,Brand_9,16.27,188,3058.76
+7,E & J Gallo Winery,109,Brand_9,16.27,127,2066.29
+7,E & J Gallo Winery,109,Brand_9,16.27,405,6589.35
+7,E & J Gallo Winery,109,Brand_9,16.27,259,4213.93
+7,E & J Gallo Winery,109,Brand_9,16.27,298,4848.46
+7,E & J Gallo Winery,109,Brand_9,16.27,284,4620.68
+7,E & J Gallo Winery,109,Brand_9,16.27,329,5352.83
+10,Ultra Beverage Company,110,Brand_10,8.16,102,832.32
+10,Ultra Beverage Company,110,Brand_10,8.16,202,1648.32
+10,Ultra Beverage Company,110,Brand_10,8.16,474,3867.84
+10,Ultra Beverage Company,110,Brand_10,8.16,399,3255.84
+10,Ultra Beverage Company,110,Brand_10,8.16,244,1991.04
+10,Ultra Beverage Company,110,Brand_10,8.16,148,1207.68
+10,Ultra Beverage Company,110,Brand_10,8.16,101,824.16
+10,Ultra Beverage Company,110,Brand_10,8.16,205,1672.8
+3,Bacardi USA,111,Brand_11,38.25,468,17901.0
+3,Bacardi USA,111,Brand_11,38.25,353,13502.25
+3,Bacardi USA,111,Brand_11,38.25,263,10059.75
+3,Bacardi USA,111,Brand_11,38.25,152,5814.0
+3,Bacardi USA,111,Brand_11,38.25,256,9792.0
+3,Bacardi USA,111,Brand_11,38.25,447,17097.75
+3,Bacardi USA,111,Brand_11,38.25,424,16218.0
+3,Bacardi USA,111,Brand_11,38.25,407,15567.75
+3,Bacardi USA,111,Brand_11,38.25,350,13387.5
+3,Bacardi USA,111,Brand_11,38.25,455,17403.75
+7,E & J Gallo Winery,112,Brand_12,24.8,152,3769.6
+7,E & J Gallo Winery,112,Brand_12,24.8,356,8828.8
+7,E & J Gallo Winery,112,Brand_12,24.8,203,5034.4
+7,E & J Gallo Winery,112,Brand_12,24.8,312,7737.6
+7,E & J Gallo Winery,112,Brand_12,24.8,493,12226.4
+7,E & J Gallo Winery,112,Brand_12,24.8,421,10440.8
+7,E & J Gallo Winery,112,Brand_12,24.8,428,10614.4
+11,Truett Hurst,113,Brand_13,59.04,342,20191.68
+11,Truett Hurst,113,Brand_13,59.04,364,21490.56
+11,Truett Hurst,113,Brand_13,59.04,133,7852.32
+11,Truett Hurst,113,Brand_13,59.04,271,15999.84
+11,Truett Hurst,113,Brand_13,59.04,480,28339.2
+11,Truett Hurst,113,Brand_13,59.04,445,26272.8
+11,Truett Hurst,113,Brand_13,59.04,477,28162.08
+11,Truett Hurst,113,Brand_13,59.04,438,25859.52
+11,Truett Hurst,113,Brand_13,59.04,155,9151.2
+11,Truett Hurst,113,Brand_13,59.04,419,24737.76
+11,Truett Hurst,113,Brand_13,59.04,482,28457.28
+11,Truett Hurst,114,Brand_14,29.61,103,3049.83
+11,Truett Hurst,114,Brand_14,29.61,267,7905.87
+11,Truett Hurst,114,Brand_14,29.61,256,7580.16
+11,Truett Hurst,114,Brand_14,29.61,148,4382.28
+11,Truett Hurst,114,Brand_14,29.61,350,10363.5
+11,Truett Hurst,114,Brand_14,29.61,116,3434.76
+11,Truett Hurst,114,Brand_14,29.61,64,1895.04
+11,Truett Hurst,114,Brand_14,29.61,373,11044.53
+11,Truett Hurst,114,Brand_14,29.61,6,177.66
+11,Truett Hurst,114,Brand_14,29.61,389,11518.29
+11,Truett Hurst,114,Brand_14,29.61,308,9119.88
+11,Truett Hurst,114,Brand_14,29.61,258,7639.38
+11,Truett Hurst,114,Brand_14,29.61,144,4263.84
+11,Truett Hurst,114,Brand_14,29.61,457,13531.77
+8,Martignetti Companies,115,Brand_15,52.02,164,8531.28
+8,Martignetti Companies,115,Brand_15,52.02,13,676.26
+8,Martignetti Companies,115,Brand_15,52.02,237,12328.74
+8,Martignetti Companies,115,Brand_15,52.02,103,5358.06
+8,Martignetti Companies,115,Brand_15,52.02,151,7855.02
+8,Martignetti Companies,115,Brand_15,52.02,308,16022.16
+8,Martignetti Companies,115,Brand_15,52.02,212,11028.24
+8,Martignetti Companies,115,Brand_15,52.02,135,7022.7
+8,Martignetti Companies,115,Brand_15,52.02,408,21224.16
+5,Brown-Forman,116,Brand_16,41.78,58,2423.24
+5,Brown-Forman,116,Brand_16,41.78,124,5180.72
+5,Brown-Forman,116,Brand_16,41.78,165,6893.7
+5,Brown-Forman,116,Brand_16,41.78,412,17213.36
+5,Brown-Forman,116,Brand_16,41.78,120,5013.6
+5,Brown-Forman,116,Brand_16,41.78,79,3300.62
+5,Brown-Forman,116,Brand_16,41.78,117,4888.26
+5,Brown-Forman,116,Brand_16,41.78,460,19218.8
+5,Brown-Forman,116,Brand_16,41.78,424,17714.72
+5,Brown-Forman,116,Brand_16,41.78,426,17798.28
+5,Brown-Forman,116,Brand_16,41.78,108,4512.24
+5,Brown-Forman,116,Brand_16,41.78,344,14372.32
+4,Constellation Brands,117,Brand_17,28.68,116,3326.88
+4,Constellation Brands,117,Brand_17,28.68,477,13680.36
+4,Constellation Brands,117,Brand_17,28.68,103,2954.04
+4,Constellation Brands,117,Brand_17,28.68,157,4502.76
+4,Constellation Brands,117,Brand_17,28.68,353,10124.04
+4,Constellation Brands,117,Brand_17,28.68,406,11644.08
+4,Constellation Brands,117,Brand_17,28.68,388,11127.84
+8,Martignetti Companies,118,Brand_18,3.76,198,744.48
+8,Martignetti Companies,118,Brand_18,3.76,314,1180.64
+8,Martignetti Companies,118,Brand_18,3.76,167,627.92
+8,Martignetti Companies,118,Brand_18,3.76,212,797.12
+8,Martignetti Companies,118,Brand_18,3.76,449,1688.24
+8,Martignetti Companies,118,Brand_18,3.76,173,650.48
+8,Martignetti Companies,119,Brand_19,56.71,165,9357.15
+8,Martignetti Companies,119,Brand_19,56.71,72,4083.12
+8,Martignetti Companies,119,Brand_19,56.71,293,16616.03
+8,Martignetti Companies,119,Brand_19,56.71,402,22797.42
+8,Martignetti Companies,119,Brand_19,56.71,281,15935.51
+8,Martignetti Companies,119,Brand_19,56.71,308,17466.68
+8,Martignetti Companies,119,Brand_19,56.71,408,23137.68
+8,Martignetti Companies,119,Brand_19,56.71,388,22003.48
+3,Bacardi USA,120,Brand_20,35.11,139,4880.29
+3,Bacardi USA,120,Brand_20,35.11,199,6986.89
+3,Bacardi USA,120,Brand_20,35.11,405,14219.55
+3,Bacardi USA,120,Brand_20,35.11,132,4634.52
+3,Bacardi USA,120,Brand_20,35.11,37,1299.07
+3,Bacardi USA,120,Brand_20,35.11,180,6319.8
+3,Bacardi USA,120,Brand_20,35.11,464,16291.04
+3,Bacardi USA,120,Brand_20,35.11,447,15694.17
+3,Bacardi USA,120,Brand_20,35.11,375,13166.25
+3,Bacardi USA,120,Brand_20,35.11,474,16642.14
+3,Bacardi USA,120,Brand_20,35.11,379,13306.69
+3,Bacardi USA,120,Brand_20,35.11,26,912.86
+6,Jim Beam Brands,121,Brand_21,24.97,234,5842.98
+6,Jim Beam Brands,121,Brand_21,24.97,369,9213.93
+6,Jim Beam Brands,121,Brand_21,24.97,55,1373.35
+6,Jim Beam Brands,121,Brand_21,24.97,442,11036.74
+6,Jim Beam Brands,121,Brand_21,24.97,268,6691.96
+6,Jim Beam Brands,121,Brand_21,24.97,287,7166.39
+6,Jim Beam Brands,121,Brand_21,24.97,31,774.07
+6,Jim Beam Brands,121,Brand_21,24.97,230,5743.1
+6,Jim Beam Brands,121,Brand_21,24.97,281,7016.57
+6,Jim Beam Brands,121,Brand_21,24.97,290,7241.3
+5,Brown-Forman,122,Brand_22,3.91,288,1126.08
+5,Brown-Forman,122,Brand_22,3.91,371,1450.61
+5,Brown-Forman,122,Brand_22,3.91,452,1767.32
+5,Brown-Forman,122,Brand_22,3.91,485,1896.35
+5,Brown-Forman,122,Brand_22,3.91,457,1786.87
+2,Pernod Ricard USA,123,Brand_23,16.16,8,129.28
+2,Pernod Ricard USA,123,Brand_23,16.16,39,630.24
+2,Pernod Ricard USA,123,Brand_23,16.16,196,3167.36
+2,Pernod Ricard USA,123,Brand_23,16.16,53,856.48
+2,Pernod Ricard USA,123,Brand_23,16.16,21,339.36
+2,Pernod Ricard USA,123,Brand_23,16.16,176,2844.16
+2,Pernod Ricard USA,123,Brand_23,16.16,224,3619.84
+8,Martignetti Companies,124,Brand_24,16.74,10,167.4
+8,Martignetti Companies,124,Brand_24,16.74,103,1724.22
+8,Martignetti Companies,124,Brand_24,16.74,384,6428.16
+8,Martignetti Companies,124,Brand_24,16.74,237,3967.38
+8,Martignetti Companies,124,Brand_24,16.74,41,686.34
+8,Martignetti Companies,124,Brand_24,16.74,284,4754.16
+8,Martignetti Companies,124,Brand_24,16.74,353,5909.22
+8,Martignetti Companies,124,Brand_24,16.74,306,5122.44
+8,Martignetti Companies,124,Brand_24,16.74,185,3096.9
+12,Ira Goldman & Williams,125,Brand_25,41.95,192,8054.4
+12,Ira Goldman & Williams,125,Brand_25,41.95,485,20345.75
+12,Ira Goldman & Williams,125,Brand_25,41.95,120,5034.0
+12,Ira Goldman & Williams,125,Brand_25,41.95,195,8180.25
+12,Ira Goldman & Williams,125,Brand_25,41.95,257,10781.15
+12,Ira Goldman & Williams,125,Brand_25,41.95,473,19842.35
+12,Ira Goldman & Williams,125,Brand_25,41.95,420,17619.0
+14,Loyal Dog Winery,126,Brand_26,37.77,165,6232.05
+14,Loyal Dog Winery,126,Brand_26,37.77,260,9820.2
+14,Loyal Dog Winery,126,Brand_26,37.77,327,12350.79
+14,Loyal Dog Winery,126,Brand_26,37.77,132,4985.64
+14,Loyal Dog Winery,126,Brand_26,37.77,22,830.94
+14,Loyal Dog Winery,126,Brand_26,37.77,285,10764.45
+14,Loyal Dog Winery,126,Brand_26,37.77,494,18658.38
+14,Loyal Dog Winery,126,Brand_26,37.77,227,8573.79
+14,Loyal Dog Winery,126,Brand_26,37.77,58,2190.66
+14,Loyal Dog Winery,126,Brand_26,37.77,62,2341.74
+14,Loyal Dog Winery,126,Brand_26,37.77,327,12350.79
+6,Jim Beam Brands,127,Brand_27,50.49,178,8987.22
+6,Jim Beam Brands,127,Brand_27,50.49,284,14339.16
+6,Jim Beam Brands,127,Brand_27,50.49,118,5957.82
+6,Jim Beam Brands,127,Brand_27,50.49,292,14743.08
+6,Jim Beam Brands,127,Brand_27,50.49,435,21963.15
+6,Jim Beam Brands,127,Brand_27,50.49,346,17469.54
+6,Jim Beam Brands,127,Brand_27,50.49,155,7825.95
+6,Jim Beam Brands,127,Brand_27,50.49,454,22922.46
+6,Jim Beam Brands,127,Brand_27,50.49,131,6614.19
+6,Jim Beam Brands,127,Brand_27,50.49,159,8027.91
+6,Jim Beam Brands,127,Brand_27,50.49,494,24942.06
+6,Jim Beam Brands,127,Brand_27,50.49,390,19691.1
+2,Pernod Ricard USA,128,Brand_28,12.88,277,3567.76
+2,Pernod Ricard USA,128,Brand_28,12.88,108,1391.04
+2,Pernod Ricard USA,128,Brand_28,12.88,421,5422.48
+2,Pernod Ricard USA,128,Brand_28,12.88,397,5113.36
+2,Pernod Ricard USA,128,Brand_28,12.88,303,3902.64
+2,Pernod Ricard USA,128,Brand_28,12.88,250,3220.0
+2,Pernod Ricard USA,128,Brand_28,12.88,180,2318.4
+2,Pernod Ricard USA,128,Brand_28,12.88,43,553.84
+2,Pernod Ricard USA,128,Brand_28,12.88,481,6195.28
+2,Pernod Ricard USA,128,Brand_28,12.88,174,2241.12
+2,Pernod Ricard USA,128,Brand_28,12.88,251,3232.88
+2,Pernod Ricard USA,128,Brand_28,12.88,30,386.4
+2,Pernod Ricard USA,128,Brand_28,12.88,359,4623.92
+2,Pernod Ricard USA,128,Brand_28,12.88,310,3992.8
+12,Ira Goldman & Williams,129,Brand_29,25.29,412,10419.48
+12,Ira Goldman & Williams,129,Brand_29,25.29,17,429.93
+12,Ira Goldman & Williams,129,Brand_29,25.29,320,8092.8
+12,Ira Goldman & Williams,129,Brand_29,25.29,395,9989.55
+12,Ira Goldman & Williams,129,Brand_29,25.29,317,8016.93
+12,Ira Goldman & Williams,129,Brand_29,25.29,40,1011.6
+12,Ira Goldman & Williams,129,Brand_29,25.29,177,4476.33
+12,Ira Goldman & Williams,129,Brand_29,25.29,24,606.96
+12,Ira Goldman & Williams,129,Brand_29,25.29,325,8219.25
+12,Ira Goldman & Williams,129,Brand_29,25.29,268,6777.72
+12,Ira Goldman & Williams,129,Brand_29,25.29,498,12594.42
+12,Ira Goldman & Williams,129,Brand_29,25.29,404,10217.16
+12,Ira Goldman & Williams,129,Brand_29,25.29,146,3692.34
+5,Brown-Forman,130,Brand_30,13.39,475,6360.25
+5,Brown-Forman,130,Brand_30,13.39,147,1968.33
+5,Brown-Forman,130,Brand_30,13.39,96,1285.44
+5,Brown-Forman,130,Brand_30,13.39,358,4793.62
+5,Brown-Forman,130,Brand_30,13.39,326,4365.14
+5,Brown-Forman,130,Brand_30,13.39,292,3909.88
+5,Brown-Forman,130,Brand_30,13.39,219,2932.41

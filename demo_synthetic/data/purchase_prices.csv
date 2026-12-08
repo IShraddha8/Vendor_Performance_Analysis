@@ -1,0 +1,31 @@
+VendorNumber,VendorName,Brand,Description,PurchasePrice,Volume,Price
+7,E & J Gallo Winery,101,Brand_1,38.2,750,53.46
+4,Constellation Brands,102,Brand_2,37.86,175,49.32
+13,Vineyard Brands,103,Brand_3,3.4,175,5.81
+15,Uncorked,104,Brand_4,4.31,750,7.13
+11,Truett Hurst,105,Brand_5,32.91,1000,54.78
+8,Martignetti Companies,106,Brand_6,25.79,175,43.47
+13,Vineyard Brands,107,Brand_7,5.66,175,7.57
+5,Brown-Forman,108,Brand_8,58.5,750,86.54
+7,E & J Gallo Winery,109,Brand_9,16.27,175,22.09
+10,Ultra Beverage Company,110,Brand_10,8.16,175,14.13
+3,Bacardi USA,111,Brand_11,38.25,750,61.65
+7,E & J Gallo Winery,112,Brand_12,24.8,750,36.34
+11,Truett Hurst,113,Brand_13,59.04,50,78.63
+11,Truett Hurst,114,Brand_14,29.61,1000,43.1
+8,Martignetti Companies,115,Brand_15,52.02,1000,76.08
+5,Brown-Forman,116,Brand_16,41.78,175,69.56
+4,Constellation Brands,117,Brand_17,28.68,1000,46.43
+8,Martignetti Companies,118,Brand_18,3.76,175,6.56
+8,Martignetti Companies,119,Brand_19,56.71,50,87.11
+3,Bacardi USA,120,Brand_20,35.11,750,47.74
+6,Jim Beam Brands,121,Brand_21,24.97,750,41.37
+5,Brown-Forman,122,Brand_22,3.91,750,6.57
+2,Pernod Ricard USA,123,Brand_23,16.16,1000,25.54
+8,Martignetti Companies,124,Brand_24,16.74,50,28.21
+12,Ira Goldman & Williams,125,Brand_25,41.95,1000,64.89
+14,Loyal Dog Winery,126,Brand_26,37.77,1000,58.97
+6,Jim Beam Brands,127,Brand_27,50.49,50,76.43
+2,Pernod Ricard USA,128,Brand_28,12.88,50,16.91
+12,Ira Goldman & Williams,129,Brand_29,25.29,50,34.24
+5,Brown-Forman,130,Brand_30,13.39,50,17.62
